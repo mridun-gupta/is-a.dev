@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "mridun-gupta"
+  },
+  "records": {
+    "NS": "ns1.hostry.com",
+    "NS": "ns2.hostry.com",
+    "NS": "ns3.hostry.com",
+    "NS": "ns4.hostry.com"
+  }
+}
